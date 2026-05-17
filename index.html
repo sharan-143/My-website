@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Money Making Website</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family:Arial;
+      background:#111;
+      color:white;
+      text-align:center;
+    }
+
+    header{
+      background:#00b894;
+      padding:20px;
+      font-size:30px;
+      font-weight:bold;
+    }
+
+    .container{
+      padding:40px;
+    }
+
+    .btn{
+      background:#0984e3;
+      color:white;
+      padding:15px 30px;
+      border:none;
+      border-radius:10px;
+      font-size:20px;
+      cursor:pointer;
+    }
+
+    .btn:hover{
+      background:#74b9ff;
+    }
+
+    footer{
+      margin-top:50px;
+      padding:20px;
+      background:#222;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  My Online Earning Website
+</header>
+
+<div class="container">
+  <h1>Welcome!</h1>
+
+  <p>
+    Learn coding, earn money online, and grow your skills.
+  </p>
+
+  <button class="btn" onclick="showMessage()">
+    Start Now
+  </button>
+
+  <p id="demo"></p>
+</div>
+
+<footer>
+  © 2026 My Website
+</footer>
+
+<script>
+  function showMessage(){
+    document.getElementById("demo").innerHTML =
+      "Success! Your website is working.";
+  }
+</script>
+
+</body>
+</html>
